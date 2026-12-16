@@ -16,4 +16,4 @@
 - Doğal Dil İşleme (NLP) alanında dil bilimi ve yazılımı kesiştirecek projeler araştırıyorum.
 
 #### 📫 Bana Ulaşın
-- **LinkedIn:** www.linkedin.com/in/rabia-altunyurt-590ab145
+- **LinkedIn:** www.linkedin.com/in/altunyurtrabia
