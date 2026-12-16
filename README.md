@@ -1,16 +1,19 @@
-## Hi there 👋
+### Merhaba, ben Rabia Altunyurt! 👋
 
-<!--
-**altunyurtrabia/altunyurtrabia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Çağdaş Türk Lehçeleri ve Edebiyatları** (4. Sınıf) ve **Anadolu Üniversitesi Bilgisayar Programcılığı** (2. Sınıf) öğrencisiyim. Dil bilimi ve edebiyat altyapımı modern yazılım geliştirme teknolojileriyle birleştirerek dijital kültür ve web projeleri üretiyorum.
 
-Here are some ideas to get you started:
+#### 💻 Odaklandığım Teknolojiler ve Araçlar
+- **Web Geliştirme:** HTML5, CSS3, JavaScript
+- **Programlama & Mobil:** Python, Dart / Flutter (Öğrenme Sürecinde)
+- **Temel Bilgisayar Bilimleri:** Veri Yapıları (Hash Tables, Ağaçlar, Listeler) ve Algoritmalar
+- **Araçlar:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Üzerinde Çalıştığım Projeler
+- **[Türk Lehçeleri ve Kültür Atlası](https://github.com/altunyurtrabia/turkic-dialects-culture-atlas):** Türk lehçeleri arasında kelime karşılaştırması yapmayı ve edebi metinleri incelemeyi sağlayan modüler web uygulaması.
+
+#### 🌱 Şu Sıralar Neler Yapıyorum?
+- JavaScript ile dinamik veri filtreleme ve modüler mimari pratikleri yapıyorum.
+- Doğal Dil İşleme (NLP) alanında dil bilimi ve yazılımı kesiştirecek projeler araştırıyorum.
+
+#### 📫 Bana Ulaşın
+- **LinkedIn:** [linkedin.com/in/rabia-altunyurt] www.linkedin.com/in/rabia-altunyurt-590ab145
